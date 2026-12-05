@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  background-color: #02252d;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  width: 85px;
+  max-width: 80px;
+  margin-bottom: 12px;
+}
+
+.subtitulo {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.play-button {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 2px solid rgba(255,255,255,0.2);
+  color: #fff;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(255,255,255,0.05);
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.cover {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.2);
+  margin-bottom: 10px;
+}
+
+#artist, #title {
+  font-size: 14px;
+  margin: 2px 0;
+}
+
+#volumeControl {
+  width: 150px;
+  margin: 10px 0;
+}
+
+.ondas {
+  margin: 10px 0;
+  height: 20px;
+}
+
+.icons img {
+  width: 24px;
+  margin: 0 5px;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.icons img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.5);
+}
+
+.ondas-container {
+  width: 100%;
+  max-width: 300px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.ondas-svg {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.boton-contacto {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 65px;
+  height: 65px;
+  cursor: pointer;
+  z-index: 9999;
+
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.boton-contacto img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.boton-contacto img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+}
+
